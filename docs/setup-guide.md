@@ -11,7 +11,7 @@ Kanakku for Google Cloud is an independent community project and is not affiliat
 - If your team has not created `daily_resource_costs` yet, ask an admin to follow [docs/admin-guide.md](admin-guide.md) once.
 
 ### Steps
-1. Install **Kanakku for Google Cloud** from the Chrome Web Store.
+1. Install **Kanakku for Google Cloud** from the [Chrome Web Store](https://chromewebstore.google.com/detail/pjbajldgiboklgbbkdpbdlhdnkekipmc).
 2. Right-click the Kanakku icon in the Chrome toolbar and select **Options** (or open `chrome://extensions` → **Details** → **Extension options**).
 3. Click **Sign in with Google** and approve the read-only BigQuery scope (`https://www.googleapis.com/auth/bigquery.readonly`).
 4. Enter your BigQuery settings:

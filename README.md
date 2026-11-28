@@ -4,6 +4,8 @@ Kanakku for Google Cloud ("Kanakku", Tamil for "accounts", pronounced *KUH-nuk-k
 
 > **Disclaimer:** Kanakku for Google Cloud is an independent community project and is not affiliated with or endorsed by Google.
 
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/pjbajldgiboklgbbkdpbdlhdnkekipmc)**
+
 ## Preview
 
 ![Kanakku for Google Cloud — Resource Cost & Insights](docs/images/kanakku-1.png)
@@ -25,7 +27,7 @@ Kanakku for Google Cloud ("Kanakku", Tamil for "accounts", pronounced *KUH-nuk-k
 
 > **Prerequisite:** Your organization or project needs the `daily_resource_costs` BigQuery summary table set up **once** by an admin (see [docs/admin-guide.md](docs/admin-guide.md)).
 
-1. **Install the extension** from the Chrome Web Store and pin **Kanakku for Google Cloud** to your Chrome toolbar.
+1. **Install the extension** from the [Chrome Web Store](https://chromewebstore.google.com/detail/pjbajldgiboklgbbkdpbdlhdnkekipmc) and pin **Kanakku for Google Cloud** to your Chrome toolbar.
 2. **Open Options:** Right-click the Kanakku toolbar icon and choose **Options** (or go to `chrome://extensions` → **Details** → **Extension options**).
 3. **Sign in with Google:** Click **Sign in with Google** and grant read-only BigQuery access (`bigquery.readonly`).
 4. **Connect your summary table:**
