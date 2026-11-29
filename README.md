@@ -8,7 +8,7 @@ Kanakku for Google Cloud ("Kanakku", Tamil for "accounts", pronounced *KUH-nuk-k
 
 ## Preview
 
-![Kanakku for Google Cloud — Demo](docs/images/kanakku-demo.gif)
+![Kanakku for Google Cloud — Demo](docs/images/kanakku-demo-v2.gif)
 
 ![Kanakku for Google Cloud — Resource Cost & Insights](docs/images/kanakku-1.png)
 
