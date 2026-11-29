@@ -25,6 +25,11 @@ Kanakku for Google Cloud is an independent community project and is not affiliat
 6. You should see: `Connected! Found the summary table in BigQuery.`
 7. Open Google Cloud Console (`https://console.cloud.google.com`) and click the Kanakku toolbar icon to open the side panel.
 
+### Quick Troubleshooting
+- **Table not found:** Double-check **Billing export project ID**, **Dataset name**, and **Summary table name** (`daily_resource_costs`).
+- **Access denied / permission error:** Ask your admin to confirm your account has **BigQuery Data Viewer** on `daily_resource_costs` and **BigQuery Job User** on the query project.
+- **No data for a resource yet:** Cloud Billing exports lag by a few hours (up to 24 hours for brand-new resources) and update on your scheduled query cadence.
+
 ---
 
 ## Option 2: Building from Source (Developers / Unpacked Extension)

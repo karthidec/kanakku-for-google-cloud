@@ -39,7 +39,7 @@ Kanakku for Google Cloud ("Kanakku", Tamil for "accounts", pronounced *KUH-nuk-k
    - **Cache time (minutes):** `60` (default)
    - **Monthly spend alert threshold (0 = off):** Optional monthly budget alert
    - **AI explanations & Gemini API key (optional):** Leave off to use the built-in **Standard Summary** locally, or enable with your own Gemini API key.
-5. **Save & verify:** Click **Save settings**, then click **Test connection** — you should see `Connected! Found the summary table in BigQuery.`
+5. **Save & verify:** Click **Save settings**, then click **Test connection** — you should see `Connected! Found the summary table in BigQuery.` (See [docs/setup-guide.md](docs/setup-guide.md#quick-troubleshooting) if you hit a permissions or table-not-found error.)
 6. **Use in Google Cloud Console:** Open any supported service or Console Home (`/home/dashboard?project=...`) and click the Kanakku toolbar icon to open the side panel.
 
 ### Option B: Building from Source (Developers)
