@@ -17,13 +17,7 @@ This guide explains how a billing or platform administrator sets up the BigQuery
    - `YOUR_DATASET_NAME` with your billing export dataset name
    - `YOUR_BILLING_ACCOUNT_ID` with your billing account ID using underscores (for example `012345_6789AB_CDEF01`)
 2. *(Optional first-time backfill)* Temporarily change `DECLARE lookback_days INT64 DEFAULT 3;` to `35` (or `90`) for your first manual run so the summary table includes the last 30+ days of history.
-3. *(Upgrading an existing `daily_resource_costs` table)* Run this once before re-running the `MERGE` query so CUD and other credit columns exist:
-   ```sql
-   ALTER TABLE `YOUR_BILLING_PROJECT_ID.YOUR_DATASET_NAME.daily_resource_costs`
-   ADD COLUMN IF NOT EXISTS cud_credits NUMERIC,
-   ADD COLUMN IF NOT EXISTS other_credits NUMERIC;
-   ```
-4. Open **BigQuery → SQL workspace** in Google Cloud Console, paste the query, and click **Run**.
+3. Open **BigQuery → SQL workspace** in Google Cloud Console, paste the query, and click **Run** (this automatically creates `daily_resource_costs` with all cost, CUD, and credit columns).
 4. Confirm `YOUR_BILLING_PROJECT_ID.YOUR_DATASET_NAME.daily_resource_costs` was created and contains rows:
    ```sql
    SELECT COUNT(*) AS row_count, MAX(latest_usage_time) AS latest_usage_time
